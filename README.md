@@ -1,115 +1,53 @@
-# Hey, I'm Aditya Yash Raj 🚀
+# Aditya Yash Raj
 
-### Data Science Student | Python Developer | Machine Learning Enthusiast
+### Data Science & Machine Learning · IIT Madras
 
-I'm pursuing a **BS in Data Science and Applications at IIT Madras**, with a strong interest in building practical software, developing machine learning solutions, and turning data into meaningful insights.
+I’m a data science student who enjoys turning experiments into useful, end-to-end products. My work spans **deep learning, computer vision, NLP, and application development**—from training and evaluating models to building interfaces and deploying demos.
 
-I enjoy working across the development lifecycle — from data preprocessing and model development to backend systems and user-facing applications.
-
-- 🎓 **Education:** IIT Madras — BS in Data Science and Applications
-- 🐍 **Programming:** Python, Java, SQL
-- 🤖 **Interests:** Machine Learning, NLP, Data Analytics, Full-Stack Development
-- 🛠️ **Building:** Data-driven applications and end-to-end ML projects
-- 🏆 **Achievement:** Department Topper in Python (S Grade)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin)](https://linkedin.com/in/mythylpink7yash)
+[![Email](https://img.shields.io/badge/Email-Get%20in%20touch-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:23f2000974@ds.study.iitm.ac.in)
+[![Live demo](https://img.shields.io/badge/Live%20demo-Hugging%20Face-FFD21E?style=flat&logo=huggingface&logoColor=black)](https://huggingface.co/spaces/23f2000974/surfaceguard-ai)
 
 ---
 
-### 🧰 Tech Stack
+## Featured project · SurfaceGuard AI
 
-**Languages**
+**Deep-learning segmentation for industrial surface defects** — a pixel-level pipeline for four defect types, developed and deployed as an interactive Hugging Face Space.
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+- Evaluated **14,393 images** (11,393 train / 3,000 test) using PyTorch and `segmentation-models-pytorch`.
+- Benchmarked a scratch U-Net against **FPN–ResNet50** and **U-Net–EfficientNet-B4**, then combined models with test-time augmentation and connected-component filtering.
+- Reached **0.650 foreground Dice** and **0.600 pixel macro F1**; reduced negative-pair false positives to **6.9%** from a 28.8% scratch baseline.
+- Trained with BCE + Dice + Lovász hinge loss, EMA weights, mixed precision, and per-class threshold calibration.
+- Prepared a validated **12,000-row Kaggle RLE submission** with round-trip encoding checks.
 
-**Data Science & Machine Learning**
+**Tools:** Python · PyTorch · U-Net · FPN · EfficientNet · Albumentations · Weights & Biases
 
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![LightGBM](https://img.shields.io/badge/LightGBM-2E8B57?style=for-the-badge)
-
-**Web Development & Tools**
-
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
-![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+[🚀 Try the live demo](https://huggingface.co/spaces/23f2000974/surfaceguard-ai) · [Deployment repository](https://github.com/23f2000974/surfaceguard-ai-deployment)
 
 ---
 
-### 🚀 Featured Projects
-### 🔐 OTP Email Verification System
+## More projects
 
-A Python-based email verification platform that implements one-time passcodes to strengthen authentication workflows.
-
-- Integrated Gmail SMTP to send email verification codes.
-
-- Implemented OTP expiry, attempt limits, and resend cooldowns.
-
-- Used HMAC protection for OTP verification.
-
-- Built backend APIs with FastAPI and a frontend using HTML, CSS, and JavaScript.
-
-- Tech: Python, FastAPI, HTML, CSS, JavaScript, Gmail SMTP, HMAC
-
-[View Repository](https://github.com/23f2000974/Otp-verification-system.git)
-
-#### 🏥 MediCore Plus — Hospital Management System
-
-A full-stack hospital management platform designed to streamline hospital workflows.
-
-- Role-based dashboards for administrators, doctors, and patients.
-- Secure authentication and role-based access control.
-- Conflict-free appointment scheduling using fixed 30-minute slots.
-- Automated reminders and monthly doctor analytics reports using Celery and Redis.
-
-**Tech:** Python, Flask, Vue.js, SQLAlchemy, Celery, Redis, SQLite, REST APIs
-
-[View Repository](https://github.com/23f2000974/MediCore_Plus)
-
-#### 🤖 Comment Category Prediction
-
-An NLP and machine learning project focused on multi-class text classification.
-
-- Combined word-level and character-level TF-IDF features.
-- Engineered 24 metadata features to enrich the text representation.
-- Developed a weighted ensemble using LightGBM, Logistic Regression, and SGD Classifier.
-- Tuned hyperparameters and decision thresholds to improve minority-class detection.
-
-**Tech:** Python, Scikit-learn, Pandas, NumPy, LightGBM, NLP
-
-[View Repository](https://github.com/23f2000974/Comment-Category-Prediction-Challenge)
-
-#### 📝 Quiz Master — Quiz Management System
-
-A web application for managing quizzes and tracking user performance.
-
-- Subject, chapter, and quiz management.
-- Authentication with hashed passwords.
-- Performance analytics and visual dashboards.
-
-**Tech:** Python, Flask, SQLite, HTML, CSS, Bootstrap
-
-[View Repository](https://github.com/23f2000974/Appdev2_QuizMaster)
+| Project | What it does | Stack |
+| --- | --- | --- |
+| [Comment Category Prediction](https://github.com/23f2000974/Comment-Category-Prediction-Challenge) | Imbalanced multi-class NLP pipeline with word/character TF-IDF, 24 metadata features, and a tuned weighted ensemble. | Python · Scikit-learn · LightGBM |
+| [MediCore Plus](https://github.com/23f2000974/MediCore_Plus) | Hospital management system with role-based dashboards, conflict-free scheduling, and background reminders/reports. | Flask · Vue.js · Celery · Redis |
+| [OTP Email Verification](https://github.com/23f2000974/Otp-verification-system) | Email OTP platform with expiry, attempt limits, resend cooldowns, and HMAC-protected verification. | Python · FastAPI |
+| [Quiz Master](https://github.com/23f2000974/Appdev2_QuizMaster) | Multi-user quiz management app with content administration and performance dashboards. | Flask · SQLAlchemy |
 
 ---
 
-### 📚 What I'm Interested In
+## Toolkit
 
-- Building reliable end-to-end machine learning pipelines.
-- Exploring NLP, feature engineering, and model evaluation.
-- Improving my software engineering and problem-solving skills.
-- Developing useful applications that solve real-world problems.
+**ML & data:** Python, PyTorch, Scikit-learn, LightGBM, Pandas, NumPy, NLP, computer vision, model evaluation  
+**Development:** Flask, FastAPI, Vue.js, REST APIs, SQLAlchemy, SQLite, Redis, Celery  
+**Other:** SQL, Java, Git, Power BI, Excel
 
-### 🤝 Let's Connect
+## Education
 
-I'm always interested in learning, collaborating on meaningful projects, and connecting with fellow developers and data enthusiasts.
-
-- 💼 [LinkedIn](https://linkedin.com/in/mythylpink7yash)
-- 📧 [Email](mailto:rajyashaditya7@gmail.com)
+**Bachelor of Science, Data Science and Applications** · Indian Institute of Technology Madras  
+Sep 2023 – Dec 2027 · Department topper in Python (S grade)
 
 ---
 
-*“Learn continuously. Build thoughtfully. Improve with every project.”*
+[GitHub](https://github.com/23f2000974) · [LinkedIn](https://linkedin.com/in/mythylpink7yash) · [Email](mailto:23f2000974@ds.study.iitm.ac.in)
